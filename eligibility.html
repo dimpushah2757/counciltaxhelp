@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Council Tax Reduction Eligibility Checker 2026/27</title>
+  <meta name="description" content="Free eligibility checker for Council Tax Reduction (Council Tax Support) in England. Answer a few questions to see if you may qualify in 2026/27.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">CouncilTax<span>Help</span></a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="eligibility.html" class="active">Eligibility Checker</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="how-to-apply.html">How to Apply</a>
+        <a href="discounts.html">Other Discounts</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Eligibility Checker</h1>
+    <p>Answer a few questions to get an indication of whether you may qualify for Council Tax Reduction in 2026/27.</p>
+  </div>
+
+  <div class="content">
+    <div class="container content-grid">
+      <main class="main-content">
+        <div class="alert alert-warning">
+          <strong>Important:</strong> This is a general guide only. Exact rules vary by local council. The result is an indication, not a decision. Always confirm with your local authority.
+        </div>
+
+        <h2>Quick Eligibility Check</h2>
+        <p>Council Tax Reduction schemes differ across England. This checker uses the most common rules for 2026/27 to give you a realistic indication.</p>
+
+        <form id="eligibility-form" class="checker-form">
+          <div class="form-group">
+            <label for="age-group">Are you (or your partner) of State Pension age?</label>
+            <select id="age-group" required>
+              <option value="">Please select</option>
+              <option value="working">No – working age</option>
+              <option value="pension">Yes – State Pension age or over</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="income-level">Roughly what is your household’s weekly income (after tax)?</label>
+            <select id="income-level" required>
+              <option value="">Please select</option>
+              <option value="none">No income / on benefits only</option>
+              <option value="low">Low (under ~£200–250 per week)</option>
+              <option value="medium">Medium (roughly £250–400 per week)</option>
+              <option value="higher">Higher (over £400 per week)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="savings">How much do you and your partner have in savings and capital?</label>
+            <select id="savings" required>
+              <option value="">Please select</option>
+              <option value="under6k">Under £6,000</option>
+              <option value="6to16k">£6,000 – £16,000</option>
+              <option value="over16k">Over £16,000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="benefits">Do you receive any of these?</label>
+            <select id="benefits" required>
+              <option value="">Please select</option>
+              <option value="passported">Income Support, income-based JSA, income-related ESA, or Guarantee Pension Credit</option>
+              <option value="uc">Universal Credit</option>
+              <option value="other">Other benefits or none of the above</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-full">Check My Eligibility</button>
+        </form>
+
+        <div id="checker-result" class="result-box"></div>
+
+        <div class="ad-slot">
+          Advertisement Placeholder
+        </div>
+
+        <h2>What Affects Eligibility?</h2>
+        <p>Most councils look at:</p>
+        <ul>
+          <li><strong>Your age</strong> – Pension-age rules are national and usually more generous. Working-age schemes are decided locally.</li>
+          <li><strong>Income</strong> – Earnings, benefits, pensions and other income. Many councils use income bands.</li>
+          <li><strong>Savings / capital</strong> – Usually a upper limit of £16,000 (sometimes lower for working-age).</li>
+          <li><strong>Household</strong> – Partner, children, and any non-dependant adults living with you.</li>
+          <li><strong>Your local scheme</strong> – Maximum reduction can be 100%, 90%, 80% or lower depending on the council.</li>
+        </ul>
+
+        <div class="alert alert-info">
+          Even if this checker suggests you may not qualify, it is still worth applying. Some councils have discretionary hardship funds or slightly different rules.
+        </div>
+      </main>
+
+      <aside class="sidebar">
+        <div class="sidebar-card">
+          <h3>Related Guides</h3>
+          <ul>
+            <li><a href="how-it-works.html">How schemes work</a></li>
+            <li><a href="how-to-apply.html">How to apply</a></li>
+            <li><a href="discounts.html">Other discounts</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-card">
+          <h3>Need more help?</h3>
+          <p style="font-size:0.9rem;color:#4a5568;">Contact your local council’s benefits team or visit their website and search for “Council Tax Reduction” or “Council Tax Support”.</p>
+        </div>
+        <div class="ad-slot" style="margin:0;">
+          Ad Placeholder
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h4>CouncilTaxHelp</h4>
+        <p style="font-size:0.9rem;margin-top:0.5rem;">Independent information about Council Tax Reduction in England.</p>
+      </div>
+      <div>
+        <h4>Guides</h4>
+        <ul>
+          <li><a href="eligibility.html">Eligibility Checker</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="how-to-apply.html">How to Apply</a></li>
+          <li><a href="discounts.html">Other Discounts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Important</h4>
+        <ul>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 CouncilTaxHelp. Information is for guidance only. Always verify with your local authority.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
